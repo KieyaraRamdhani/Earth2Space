@@ -2,17 +2,13 @@
 ### Beyond Earth, Towards the Stars.
 
 <p align="center">
-  <img src="assets/earthtomars-typing-banner.gif" width="100%" alt="Earth to Moon to Mars animated banner"/>
-</p>
-
-<p align="center">
   <strong>IDENTIFYING EARTH'S ANALOG LOCATIONS FOR PERMANENT MOON & MARS BASES</strong>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/NASA-Space%20Apps%20Challenge-0B3D91?style=for-the-badge&logo=nasa&logoColor=white"/>
   <img src="https://img.shields.io/badge/Planetary-Exploration-5141A8?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Status-Student%20Project-D96A4A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Project-EarthToMars-101B3A?style=for-the-badge"/>
 </p>
 
 <p align="center">
@@ -42,7 +38,7 @@
 
 **What if the key to establishing permanent human settlements on the Moon and Mars could be found right here on Earth?**
 
-EarthToMars is a planetary exploration project developed for the **NASA Space Apps Challenge**.
+EarthToMars is a planetary exploration project developed for the NASA Space Apps Challenge.
 
 The project explores how Earth's extreme environments can serve as analog locations for studying the geological, geographical and environmental conditions associated with future lunar and Martian settlements.
 
@@ -54,28 +50,10 @@ Our mission is to connect discoveries on Earth with humanity's future beyond it.
 
 ## 🪐 02. Explore the Three Worlds
 
-<table>
-<tr>
-<td align="center" width="33%">
-<img src="assets/earth-analog.png" width="150" alt="Earth"/>
-<h3>🌍 EARTH</h3>
-<strong>Our Natural Laboratory</strong>
-<p>Discover extreme environments that provide valuable opportunities for planetary analog research.</p>
-</td>
-<td align="center" width="33%">
-<img src="assets/moon-analog.png" width="150" alt="Moon"/>
-<h3>🌕 MOON</h3>
-<strong>Our Next Frontier</strong>
-<p>Investigate environments that may help researchers prepare for future lunar exploration and habitats.</p>
-</td>
-<td align="center" width="33%">
-<img src="assets/mars-analog.png" width="150" alt="Mars"/>
-<h3>🔴 MARS</h3>
-<strong>Our Future Frontier</strong>
-<p>Explore landscapes that offer opportunities to study conditions relevant to Martian exploration.</p>
-</td>
-</tr>
-</table>
+| 🌍 EARTH | 🌕 MOON | 🔴 MARS |
+|---|---|---|
+| **Our Natural Laboratory** | **Our Next Frontier** | **Our Future Frontier** |
+| Discover extreme environments that provide opportunities for planetary analog research. | Investigate environments relevant to future lunar exploration and habitats. | Explore landscapes that offer opportunities to study conditions relevant to Martian exploration. |
 
 ---
 
@@ -86,8 +64,6 @@ Earth contains remarkable environments that allow scientists to investigate cond
 EarthToMars highlights several locations with interesting geological and environmental characteristics.
 
 ### 🏜️ Atacama Desert, Chile
-
-<img src="assets/atacama-analog.png" width="100%" alt="Atacama Desert landscape"/>
 
 One of the driest places on Earth. Its extreme aridity, soil characteristics and Mars-like landscapes make it an important location for planetary analog research.
 
