@@ -1,4 +1,4 @@
-# 🚀 EarthToMars
+# EarthToMars
 ### Beyond Earth, Towards the Stars.
 
 <p align="center">
