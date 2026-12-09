@@ -1,270 +1,292 @@
-🚀 EarthToMars
-
-Beyond Earth, Towards the Stars
+# 🚀 EarthToMars
+### Beyond Earth, Towards the Stars.
 
 <p align="center">
-  <img src="assets/earthtomars-typing-banner.gif" width="100%" alt="Animated Earth to Moon to Mars banner"/>
+  <img src="assets/earthtomars-typing-banner.gif" width="100%" alt="Earth to Moon to Mars animated banner"/>
 </p>
+
 <p align="center">
-  <b>IDENTIFYING EARTH'S ANALOG LOCATIONS FOR PERMANENT MOON & MARS BASES</b>
+  <strong>IDENTIFYING EARTH'S ANALOG LOCATIONS FOR PERMANENT MOON & MARS BASES</strong>
 </p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/NASA-Space%20Apps%20Challenge-0B3D91?style=for-the-badge&logo=nasa&logoColor=white"/>
   <img src="https://img.shields.io/badge/Planetary-Exploration-5141A8?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Project-EarthToMars-101B3A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Student%20Project-D96A4A?style=for-the-badge"/>
 </p>
+
 <p align="center">
   🌍 EARTH &nbsp; → &nbsp; 🌕 MOON &nbsp; → &nbsp; 🔴 MARS
 </p>
 
-⸻
+---
 
-🌌 01. THE MISSION
+## 🌌 Table of Contents
 
-What if the key to establishing permanent human settlements on the Moon and Mars could be found right here on Earth?
+- [01. The Mission](#-01-the-mission)
+- [02. Explore the Three Worlds](#-02-explore-the-three-worlds)
+- [03. Earth Analog Locations](#-03-earth-analog-locations)
+- [04. Project Objectives](#-04-project-objectives)
+- [05. Website Experience](#-05-website-experience)
+- [06. Mobile Application Concept](#-06-mobile-application-concept)
+- [07. Design System](#-07-design-system)
+- [08. Technology Stack](#-08-technology-stack)
+- [09. Scientific Data Sources](#-09-scientific-data-sources)
+- [10. Research Methodology](#-10-research-methodology)
+- [11. Project Vision](#-11-project-vision)
+- [12. NASA Space Apps Challenge](#-12-nasa-space-apps-challenge)
 
-EarthToMars is a planetary exploration project developed for the NASA Space Apps Challenge.
+---
 
-Our mission is to identify locations on Earth that share environmental, geological and geographical similarities with potential permanent human settlement locations on the Moon and Mars.
+## 🌌 01. The Mission
 
-By exploring Earth’s extreme environments, we aim to discover real-world analog locations that can help researchers understand the conditions, challenges and possibilities of establishing permanent extraterrestrial habitats.
+**What if the key to establishing permanent human settlements on the Moon and Mars could be found right here on Earth?**
 
-We bring together planetary science, geographical exploration, environmental research and technology to explore humanity’s future beyond Earth.
+EarthToMars is a planetary exploration project developed for the **NASA Space Apps Challenge**.
 
-⸻
+The project explores how Earth's extreme environments can serve as analog locations for studying the geological, geographical and environmental conditions associated with future lunar and Martian settlements.
 
-🪐 02. EXPLORE THE THREE WORLDS
+By identifying similarities between terrestrial landscapes and extraterrestrial environments, EarthToMars aims to make planetary research more accessible through technology, geographical exploration and scientific visualisation.
+
+Our mission is to connect discoveries on Earth with humanity's future beyond it.
+
+---
+
+## 🪐 02. Explore the Three Worlds
 
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="assets/earth-analog.png" width="160" alt="Earth"/>
+<img src="assets/earth-analog.png" width="150" alt="Earth"/>
 <h3>🌍 EARTH</h3>
-<b>Our Natural Laboratory</b>
-<p>Discover extreme environments that can help simulate extraterrestrial conditions.</p>
+<strong>Our Natural Laboratory</strong>
+<p>Discover extreme environments that provide valuable opportunities for planetary analog research.</p>
 </td>
 <td align="center" width="33%">
-<img src="assets/moon-analog.png" width="160" alt="Moon"/>
+<img src="assets/moon-analog.png" width="150" alt="Moon"/>
 <h3>🌕 MOON</h3>
-<b>Our Next Frontier</b>
-<p>Explore locations that resemble potential lunar base environments.</p>
+<strong>Our Next Frontier</strong>
+<p>Investigate environments that may help researchers prepare for future lunar exploration and habitats.</p>
 </td>
 <td align="center" width="33%">
-<img src="assets/mars-analog.png" width="160" alt="Mars"/>
+<img src="assets/mars-analog.png" width="150" alt="Mars"/>
 <h3>🔴 MARS</h3>
-<b>Our Future Frontier</b>
-<p>Identify landscapes that can help us prepare for permanent Martian settlements.</p>
+<strong>Our Future Frontier</strong>
+<p>Explore landscapes that offer opportunities to study conditions relevant to Martian exploration.</p>
 </td>
 </tr>
 </table>
 
-⸻
+---
 
-🌍 03. EARTH ANALOG LOCATIONS
+## 🌍 03. Earth Analog Locations
 
-Earth contains some of the most extreme environments in our solar system’s planetary analog research.
+Earth contains remarkable environments that allow scientists to investigate conditions relevant to planetary exploration.
 
-These locations offer opportunities to study environmental conditions and geological features that may help us prepare for future space exploration.
+EarthToMars highlights several locations with interesting geological and environmental characteristics.
 
-🏜️ Atacama Desert, Chile
+### 🏜️ Atacama Desert, Chile
 
 <img src="assets/atacama-analog.png" width="100%" alt="Atacama Desert landscape"/>
 
-One of Earth’s driest environments, the Atacama Desert offers valuable opportunities to study extreme aridity, soil conditions and Mars-like landscapes.
+One of the driest places on Earth. Its extreme aridity, soil characteristics and Mars-like landscapes make it an important location for planetary analog research.
 
-❄️ Antarctica
+### ❄️ Antarctica
 
-An environment characterised by extreme cold, isolation and challenging living conditions. It offers valuable insights into the logistics of operating in remote and hostile environments.
+An environment characterised by extreme cold, isolation and challenging living conditions. Antarctica provides opportunities to investigate the practical challenges of operating in remote and hostile environments.
 
-🌋 Hawaii, USA
+### 🌋 Hawaii, USA
 
-Volcanic landscapes and basaltic formations provide opportunities to investigate geological features relevant to lunar and planetary surface research.
+Volcanic landscapes and basaltic formations provide opportunities to investigate geological processes and surface features relevant to planetary science.
 
-🧊 Arctic Regions
+### 🧊 Arctic Regions
 
-Cold environments, ice deposits and seasonal variations provide useful comparisons for polar exploration research.
+Cold environments, ice deposits and seasonal variations offer valuable opportunities for studying polar exploration conditions.
 
-🌋 Iceland
+### 🌋 Iceland
 
-Volcanic landscapes, geothermal activity and rugged terrain offer opportunities to investigate geological analog environments.
+Volcanic landscapes, geothermal activity and rugged terrain provide interesting geological analog environments.
 
-These are potential environmental analogs, not exact replicas of lunar or Martian conditions.
+> **Research note:** These locations are potential environmental and geological analogs. They are not exact replicas of lunar or Martian conditions.
 
-⸻
+---
 
-🎯 04. PROJECT OBJECTIVES
+## 🎯 04. Project Objectives
 
-* 🌍 Identify Earth locations with Moon-like and Mars-like characteristics.
-* 🛰️ Explore geographical and geological similarities.
-* 🌡️ Compare environmental conditions and temperature ranges.
-* 🗺️ Visualise analog locations through interactive mapping.
-* 🌕 Investigate potential lunar habitat environments.
-* 🔴 Explore possible environments for future Martian settlements.
-* 🔬 Support scientific research through publicly available datasets.
-* 🚀 Make planetary exploration information accessible through technology.
+EarthToMars aims to:
 
-⸻
+- 🌍 Identify terrestrial locations with Moon-like and Mars-like characteristics.
+- 🛰️ Investigate geographical and geological similarities.
+- 🌡️ Explore environmental conditions and temperature variations.
+- 🗺️ Visualise potential analog locations through interactive mapping.
+- 🌕 Investigate environments relevant to future lunar habitats.
+- 🔴 Explore environments relevant to future Martian settlements.
+- 🔬 Incorporate publicly available scientific datasets.
+- 🚀 Make planetary exploration information accessible through technology.
 
-🛰️ 05. WEBSITE DESIGN — REACT
+---
 
-Our website is designed to provide an immersive planetary exploration experience.
+## 🛰️ 05. Website Experience
 
-Inspired by NASA mission dashboards, space exploration interfaces and futuristic technology, the website combines scientific information with an interactive and visually engaging experience.
+The EarthToMars website is designed to create an immersive planetary exploration experience.
 
-✨ Website Design Features
+Inspired by space exploration interfaces, NASA mission dashboards and futuristic technology, the website combines scientific information with an interactive visual experience.
 
-Feature	Description
-Space-themed landing page	Immersive introduction to the mission
-Interactive planet sections	Explore Earth, Moon and Mars
-Geographic mapping	Discover potential Earth analog locations
-Location profiles	View environmental and geological information
-Comparison dashboard	Compare Earth locations with planetary environments
-Data visualisations	Display scientific information clearly
-Responsive interface	Optimised for desktop, tablet and mobile
+### Website Features
 
-🌌 Visual Design Direction
+| Feature | Description |
+|---|---|
+| Space-themed landing page | Immersive introduction to the mission |
+| Planetary exploration | Dedicated Earth, Moon and Mars sections |
+| Geographic mapping | Discover potential Earth analog locations |
+| Location profiles | Explore geological and environmental information |
+| Comparison dashboard | Compare terrestrial and planetary environments |
+| Data visualisation | Present scientific information clearly |
+| Responsive interface | Support desktop, tablet and mobile devices |
 
-* Deep-space backgrounds and subtle starfield animations.
-* Glowing planetary elements.
-* Animated transitions between exploration sections.
-* Interactive location cards.
-* Modern typography and futuristic interface elements.
-* Clean navigation and responsive layouts.
+### Visual Experience
 
-⸻
+- Deep-space backgrounds and starfield animations.
+- Glowing planetary elements.
+- Animated transitions between exploration sections.
+- Interactive location cards.
+- Modern typography and futuristic interface elements.
+- Responsive layouts and intuitive navigation.
 
-📱 06. MOBILE APPLICATION DESIGN
+---
 
-EarthToMars also aims to bring planetary exploration to mobile devices through a dedicated mobile experience.
+## 📱 06. Mobile Application Concept
 
-The mobile application focuses on accessibility, exploration and presenting scientific information in a simple, interactive format.
+EarthToMars also explores the possibility of bringing planetary exploration to mobile devices.
 
-Flutter
+The proposed mobile experience focuses on accessibility, location discovery and presenting scientific information in an engaging format.
 
-Flutter is used as a cross-platform mobile development technology.
+### Flutter
 
-Design features:
+Flutter is considered as a cross-platform development option for:
 
-* Mobile exploration dashboard.
-* Interactive planetary navigation.
-* Location discovery screens.
-* Environmental information cards.
-* Planetary comparison screens.
-* Responsive layouts and animations.
+- Mobile exploration dashboards.
+- Interactive planetary navigation.
+- Location discovery screens.
+- Environmental information cards.
+- Planetary comparison screens.
+- Responsive layouts and animations.
 
-React Native
+### React Native
 
-React Native is another mobile development technology considered for the application experience.
+React Native is another potential technology for developing:
 
-Design features:
+- Cross-platform mobile interfaces.
+- Interactive location discovery.
+- Reusable interface components.
+- Smooth navigation.
+- Planetary information dashboards.
+- Mobile-friendly data visualisations.
 
-* Cross-platform mobile interfaces.
-* Interactive location discovery.
-* Reusable interface components.
-* Smooth navigation.
-* Planetary information dashboards.
-* Mobile-friendly data visualisations.
+The goal is to maintain a consistent visual identity across the website and mobile experience.
 
-📲 Mobile Experience
+---
 
-The mobile interface aims to maintain the same visual identity as the website.
+## 🎨 07. Design System
 
-Users should be able to explore locations, discover environmental similarities and navigate between Earth, Moon and Mars from their mobile devices.
+The EarthToMars visual identity is inspired by deep space, planetary exploration and futuristic mission-control interfaces.
 
-⸻
+### Colour Palette
 
-🎨 07. DESIGN SYSTEM
+| Element | Hex Code |
+|---|---|
+| Main Background | `#070B1A` |
+| Secondary Background | `#101B3A` |
+| Electric Blue | `#55C7FF` |
+| Nebula Purple | `#5141A8` |
+| Lunar Silver | `#C8D0E0` |
+| Mars Red | `#D96A4A` |
 
-The visual identity is inspired by deep space, planetary exploration and NASA mission-control interfaces.
+### Typography
 
-Element	Design
-Main Background	#070B1A
-Secondary Background	#101B3A
-Electric Blue	#55C7FF
-Nebula Purple	#5141A8
-Lunar Silver	#C8D0E0
-Mars Red	#D96A4A
-Heading Font	Orbitron
-Body Font	Inter
+- **Headings:** Orbitron
+- **Body:** Inter
 
-Design Principles
+### Design Principles
 
-1. Immersive: Create a space-inspired exploration experience.
-2. Interactive: Allow users to discover and compare locations.
-3. Accessible: Present scientific information clearly.
-4. Responsive: Support different screen sizes and devices.
-5. Consistent: Maintain a unified design across web and mobile.
+1. **Immersive:** Create a space-inspired exploration experience.
+2. **Interactive:** Encourage users to discover and compare locations.
+3. **Accessible:** Present scientific information clearly.
+4. **Responsive:** Support different screen sizes and devices.
+5. **Consistent:** Maintain a unified visual identity across platforms.
 
-⸻
+---
 
-💻 08. TECHNOLOGY STACK
+## 💻 08. Technology Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,flutter,dart,js,ts,html,css,python" alt="Technology stack"/>
 </p>
 
-Technology	Purpose
-React	Website development
-Flutter	Mobile application development
-React Native	Mobile application development
-JavaScript	Interactive functionality
-Python	Scientific data processing
-HTML5	Website structure
-CSS3	Website styling
+| Technology | Purpose |
+|---|---|
+| React | Website development |
+| JavaScript | Interactive functionality |
+| HTML5 | Website structure |
+| CSS3 | Website styling |
+| Python | Potential scientific data processing |
+| Flutter | Proposed cross-platform mobile development |
+| Dart | Flutter application development |
+| React Native | Alternative mobile development approach |
 
-⸻
+*Technologies listed include both project development tools and technologies considered for future development.*
 
-🔭 09. SCIENTIFIC DATA SOURCES
+---
 
-Our project aims to use publicly available scientific information from trusted sources.
+## 🔭 09. Scientific Data Sources
 
-Data Source	Research Application
-NASA Open Data	NASA scientific datasets
-NASA Earthdata	Earth observation and environmental information
-NASA Planetary Data System	Planetary scientific datasets
-USGS Astrogeology	Planetary geology and mapping
+EarthToMars aims to draw on publicly available scientific information from established research organisations.
 
-⸻
+| Data Source | Research Application |
+|---|---|
+| [NASA Open Data](https://data.nasa.gov/) | NASA scientific datasets |
+| [NASA Earthdata](https://www.earthdata.nasa.gov/) | Earth observation and environmental information |
+| [NASA Planetary Data System](https://pds.nasa.gov/) | Planetary scientific datasets |
+| [USGS Astrogeology](https://astrogeology.usgs.gov/) | Planetary geology and mapping |
 
-🧪 10. OUR RESEARCH APPROACH
+These resources can support the investigation of terrestrial environments and their similarities to planetary conditions.
 
-Our research process follows five main stages.
+---
 
-01 — DISCOVER
+## 🧪 10. Research Methodology
 
-Identify potential Earth analog locations and their environmental characteristics.
+The project follows a five-stage research approach.
 
-02 — COLLECT
+### 01 — DISCOVER
+Identify potential Earth analog locations and investigate their environmental characteristics.
 
-Gather relevant geographical, geological and environmental datasets.
+### 02 — COLLECT
+Gather relevant geographical, geological and environmental information from available datasets.
 
-03 — ANALYSE
+### 03 — ANALYSE
+Investigate similarities and differences between terrestrial environments and known lunar and Martian conditions.
 
-Compare collected information with known lunar and Martian environmental conditions.
+### 04 — VISUALISE
+Present findings through interactive maps, location profiles and comparison dashboards.
 
-04 — VISUALISE
+### 05 — EXPLORE
+Use the research to investigate how Earth-based studies can contribute to future planetary exploration and habitat development.
 
-Present potential analog locations through interactive maps, comparisons and dashboards.
+---
 
-05 — EXPLORE
-
-Use the findings to investigate how Earth-based research can contribute to future space habitats.
-
-⸻
-
-🌠 11. PROJECT VISION
+## 🌠 11. Project Vision
 
 Humanity is moving towards a future where living beyond Earth may become possible.
 
-However, establishing permanent bases on the Moon and Mars requires understanding extreme environments, available resources, geological conditions and the challenges of long-term human habitation.
+However, establishing permanent bases on the Moon and Mars requires a deeper understanding of extreme environments, geological conditions, available resources and the challenges of long-term human habitation.
 
 Earth provides valuable natural environments where researchers can investigate some of these challenges.
 
-EarthToMars aims to connect those environments with the next chapter of planetary exploration.
+**EarthToMars connects what we can discover on Earth with what humanity may achieve beyond it.**
 
-⸻
+---
 
-🏆 12. NASA SPACE APPS CHALLENGE
+## 🏆 12. NASA Space Apps Challenge
 
 <p align="center">
   <img src="https://img.shields.io/badge/EXPLORE-SPACE-0B3D91?style=for-the-badge"/>
@@ -272,25 +294,23 @@ EarthToMars aims to connect those environments with the next chapter of planetar
   <img src="https://img.shields.io/badge/BUILD-THE%20FUTURE-D96A4A?style=for-the-badge"/>
 </p>
 
-Developed for the NASA Space Apps Challenge, bringing together science, technology, innovation and creativity to explore challenges facing humanity.
+Developed as an independent student project for the **NASA Space Apps Challenge**, bringing together science, technology, research and creativity to explore the future of planetary exploration.
 
 <p align="center">
-
-🌍 EXPLORE EARTH.
-
-🌕 UNDERSTAND THE MOON.
-
-🔴 PREPARE FOR MARS.
-
-The future of space exploration starts with what we discover on Earth.
-
-🚀 EarthToMars
-
-Beyond Earth, Towards the Stars.
-
+  🌍 <strong>EXPLORE EARTH.</strong>
+  <br/>
+  🌕 <strong>UNDERSTAND THE MOON.</strong>
+  <br/>
+  🔴 <strong>PREPARE FOR MARS.</strong>
+  <br/><br/>
+  The future of space exploration starts with what we discover on Earth.
+  <br/><br/>
+  🚀 <strong>EarthToMars</strong>
+  <br/>
+  <em>Beyond Earth, Towards the Stars.</em>
 </p>
 
-⸻
+---
 
 <p align="center">
   <sub>Independent student project | NASA Space Apps Challenge | Not an official NASA product</sub>
