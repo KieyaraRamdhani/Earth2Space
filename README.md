@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  🌍 EARTH &nbsp; → &nbsp; 🌕 MOON &nbsp; → &nbsp; 🔴 MARS
+   EARTH &nbsp; → &nbsp;  MOON &nbsp; → &nbsp;  MARS
 </p>
 
 ---
